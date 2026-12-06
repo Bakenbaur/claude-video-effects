@@ -1,0 +1,14 @@
+{
+  "lang": "ru",
+  "focus": [0.5, 0.33],
+  "checklist_title": "Оценки",
+  "effects": [
+    {"name": "giant_captions", "start": 0.0, "end": 3.5, "text": "ОЦЕНКИ", "sub": "от экономиста", "label": "Хук"},
+    {"name": "glitter_spotlight", "start": 3.5, "end": 8.0, "text": "S", "label": "Депозит"},
+    {"name": "tier_list", "start": 8.0, "end": 14.0, "title": "Куда деть деньги?", "items": {"S": "депозит", "B": "рассрочка 0%"}, "label": "Рассрочка"},
+    {"name": "moody", "start": 14.0, "end": 18.0, "label": "Конверт"},
+    {"name": "the_bill", "start": 18.0, "end": 23.0, "title": "КРЕДИТ", "items": [["Телефон", "500 000 ₸"], ["Проценты", "171 000 ₸"]], "total": ["ИТОГО", "671 000 ₸"], "label": "Кредит"},
+    {"name": "reject_stamp", "start": 23.0, "end": 26.0, "text": "МИКРОЗАЙМ", "label": "Микрозайм"},
+    {"name": "pullback", "start": 26.0, "end": 29.0, "text": "А вы?", "label": "Ваша оценка"}
+  ]
+}
